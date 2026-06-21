@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nursing Interview Prep Ghana</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Nursing Interview Prep Ghana</h1>
+    <p>Your Guide to Nursing & Midwifery Interview Success</p>
+</header>
+
+<section>
+    <h2>Common Interview Questions</h2>
+    <ul>
+        <li>Tell us about yourself.</li>
+        <li>Why do you want to become a nurse?</li>
+        <li>Why should we choose you?</li>
+        <li>What qualities make a good nurse?</li>
+        <li>What do you know about our institution?</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Interview Tips</h2>
+    <ul>
+        <li>Dress professionally.</li>
+        <li>Arrive early.</li>
+        <li>Maintain eye contact.</li>
+        <li>Speak confidently.</li>
+        <li>Be honest in your responses.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Motivational Quote</h2>
+    <button onclick="showQuote()">Get Inspiration</button>
+    <p id="quote"></p>
+</section>
+
+<footer>
+    <p>© 2026 Nursing Interview Prep Ghana</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+function showQuote() {
+    document.getElementById("quote").innerHTML =
+    "Success in your nursing interview starts with preparation, confidence, and faith in yourself.";
+}
